@@ -1,6 +1,11 @@
 # Change Log
 <br/>
 
+## [0.9.670] - 2026-12-07
+
+### Added
+- New firmware version scheme accepted by core engine
+
 
 ## [0.9.647] - 2026-08-27
 
